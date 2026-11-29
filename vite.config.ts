@@ -28,6 +28,8 @@ const staticPages: [string, string][] = [
   ['bn/guides/income-tax-rates/', 'bn/guides/income-tax-rates/index.html'],
   ['guides/investment-tax-rebate/', 'guides/investment-tax-rebate/index.html'],
   ['bn/guides/investment-tax-rebate/', 'bn/guides/investment-tax-rebate/index.html'],
+  ['guides/sanchaypatra-tax/', 'guides/sanchaypatra-tax/index.html'],
+  ['bn/guides/sanchaypatra-tax/', 'bn/guides/sanchaypatra-tax/index.html'],
   ['privacy.html', 'privacy.html'],
 ]
 
